@@ -1026,7 +1026,7 @@ home-assistant-intents==2025.6.23
 homematicip==2.0.6
 
 # homeassistant.components.remember_the_milk
-httplib2==0.20.4
+httplib2==0.32.0
 
 # homeassistant.components.huawei_lte
 huawei-lte-api==1.11.0
